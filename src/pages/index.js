@@ -39,9 +39,15 @@ export default function PTLintasWahanaLanding() {
       <header className="fixed top-0 left-0 w-full z-50 bg-white shadow-sm">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Globe className="text-blue-700" />
+            
             <h1 className="font-bold text-xl text-blue-900">
-              PT Lintas Wahana Teknologi
+               <img
+                  src="/images/oip.png"
+                  alt="Logo"
+                  className="w-30 inline-block"
+                />
+                
+            
             </h1>
           </div>
 
@@ -64,7 +70,7 @@ export default function PTLintasWahanaLanding() {
       {/* HERO */}
       <section className="relative h-screen overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1451187580459-43490279c0fa"
+          src="/images/Li.jpg"
           alt="hero"
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -137,7 +143,7 @@ export default function PTLintasWahanaLanding() {
 
           <div className="relative">
             <img
-              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72"
+              src="/images/oo.png"
               alt="office"
               className="rounded-3xl shadow-2xl w-full h-[500px] object-cover"
             />
@@ -196,7 +202,7 @@ export default function PTLintasWahanaLanding() {
             {/* BIG CARD */}
             <div className="lg:col-span-2 bg-gradient-to-br from-[#001d55] to-[#003cb3] rounded-3xl p-10 text-white relative overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+                src="/images/ka.jpeg"
                 alt="cloud"
                 className="absolute inset-0 w-full h-full object-cover opacity-20"
               />
